@@ -1,0 +1,79 @@
+/* Styles généraux */
+:root {
+    --primary-color: #007bff; /* Bleu */
+    --secondary-color: #6c757d; /* Gris */
+    --light-color: #f8f9fa; /* Blanc cassé */
+    --dark-color: #343a40; /* Gris foncé */
+    --text-color: #212529;
+    --heading-color: #343a40;
+    --font-family: 'Arial', sans-serif;
+}
+
+body {
+    font-family: var(--font-family);
+    margin: 0;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--light-color);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--heading-color);
+    margin-bottom: 1rem;
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section {
+    padding: 60px 0;
+    text-align: center;
+}
+
+.section:nth-child(even) {
+    background-color: #e9ecef; /* Légèrement gris pour alterner les sections */
+}
+
+/* Header et Navigation */
+header {
+    background-color: var(--dark-color);
+    color: #fff;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #fff;
+  
+
+  }
